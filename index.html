@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+    <!--Home Section-->
+    <div class="header">
+        <div class="container">
+            <nav>
+                <!-- <img src="images/logo.png" alt="" class="logo-img"> -->
+                 <h1><span>D</span>anial</h1>
+                <ul class="menus">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#potfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><i class="fa-solid fa-xmark closemenu" onclick="closemenu()"></i></li>
+                </ul>
+                <i class="fa-solid fa-bars openmenu" onclick="openmenu()"></i> 
+                
+            </nav>
+            <div class="header-text">
+                <p>Frontend Devoloper</p>
+                <h1>Hi ,I'm <span>Dani</span> <br>from Pakistan</h1>
+            </div>
+        </div>
+    </div>
+    <!------About------->
+    <div id="About">
+        <div class="container">
+            <div class="row">
+                <div class="col-row-1">
+                    <img src="images/user.png" alt="this is an image">
+                </div>
+                <div class="col-row-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I am a passionate Frontend Web Developer dedicated to crafting visually stunning, user-friendly, and responsive websites. With expertise in HTML, CSS, and JavaScript, I specialize in turning ideas into functional and engaging digital experiences.</p>
+                    <div class="tab-titles">
+                        <div class="tab-links active-link" onclick="opentab('skills')">Skills</div>
+                        <div class="tab-links" onclick="opentab('experience')">Experience</div>
+                        <div class="tab-links" onclick="opentab('education')">Education</div>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Frontend Dev</span> <br>Build the frontend web</li>
+                            <li><span>Web Develpor</span> <br>Develop frontend and backend websites</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025 - Current</span> <br>frontend developer at Fiverr.</li>
+                            <!-- <li><span>2019 - 2021</span> <br>Team Lead at StartApp Apna College</li> -->
+                            <li><span>2023 - 2024</span> <br>Internship at Istta Institute Islamabad</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Matriculation</span> <br>Completed my matric with 83%</li>
+                            <li><span>Intermediate</span> <br>I just Completed my Inter</li>
+                            <li><span>CS (continue)</span> <br>Student of Computer Science in Lahore</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <!----Services------>
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>I am the Web develpor and designer.I will create a responsive  <br>
+                    website for mine  clients and for Companies</p>
+                        <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-draw-polygon"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>I am the UI/UX Designer.I Will design Modern website for your Business. <br>
+                    I am capable to change your old website into new attrective one</p>
+                        <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Design</h2>
+                    <p>My journey of coding is start to make App So i <br>
+                    will create a Modern App for your Business and games</p>
+                        <a href="#">Learn more</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!--------Potfolio---------->
+    <div id="potfolio">
+        <div class="container">
+            <h1 class="sub-title">About Me</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png" alt="this is an image">
+                    <div class="work-content">
+                        <h3>Social Media App</h3>
+                        <p>I create a Social Media App for Media. <br>
+                             and also work with Team</p>
+                             <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png" alt="this is an image">
+                    <div class="work-content">
+                        <h3>Music App</h3>
+                        <p>I will make a Music App<br>
+                             for Listening the Music</p>
+                             <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png" alt="this is an image">
+                    <div class="work-content">
+                        <h3>Online Shopping App</h3>
+                        <p>I will made a Shopping App for selling the products <br>
+                            and interect with clients</p>
+                             <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+            
+        </div>
+    </div>
+    <!--Contact Me-->
+    <div id="contact">
+        <div class="container">
+            <div class="main-contact">
+                <div class="contact-left">
+                    <h1 class="sub-title title">Contact Me</h1>
+                    <div class="envelope"><i class="fa-solid fa-envelope"></i><p>daniabbasi879@gmail.com</p></div>
+                    <div class="phone"><i class="fa-solid fa-phone"></i><p>03448818541</p></div>
+                    <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form action="" autocomplete="off">
+                        <input type="text" name="name" placeholder="Enter Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="Message" id="" placeholder="Message" rows="8"></textarea>
+                        <button class="btn btn2">Submit</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Copyright-->
+    <div class="copyright">
+        <div class="text">
+            <p>Copyright @ Dani.Made with by Web Develpor</p>
+        </div>
+    </div>
+
+
+
+
+    <!-- <script>
+        
+        let tablinks =document.querySelectorAll('.tab-links');
+        let tabcontents = document.querySelectorAll('.tab-contents');
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+
+        let menus =document.querySelector(".menus");
+
+        function openmenu (){
+            menus.style.right ="0";
+        }
+        function closemenu (){
+            menus.style.right ="-200px";
+            
+        }
+            
+    </script> -->
+    
+</body>
+</html>
